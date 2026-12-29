@@ -1,5 +1,13 @@
 # DBA
 
+[![MySQL 8.0](https://img.shields.io/badge/MySQL-8.0-blue?logo=mysql)](https://www.mysql.com/)
+[![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL-16-blue?logo=postgresql)](https://www.postgresql.org/)
+[![MongoDB 7](https://img.shields.io/badge/MongoDB-7-green?logo=mongodb)](https://www.mongodb.com/)
+[![Docker Compose](https://img.shields.io/badge/Docker-Compose-blue?logo=docker)](https://docs.docker.com/compose/)
+[![Python 3](https://img.shields.io/badge/Python-3-yellow?logo=python)](https://www.python.org/)
+[![SQL](https://img.shields.io/badge/SQL-standard-purple)](https://en.wikipedia.org/wiki/SQL)
+[![CloudBeaver](https://img.shields.io/badge/CloudBeaver-visualizador-lightgrey)](https://cloudbeaver.io/)
+
 Repositorio de problemas de bases de datos por dominio, con un entorno de MySQL 8 levantado por Docker Compose y un visualizador web (CloudBeaver) para consultarlo desde el navegador.
 
 ## Estructura del repo
