@@ -1,0 +1,40 @@
+Ecommerce - Bases de Datos NoSQL Documentales (MongoDB)
+PASO 0: CARGA INICIAL DE DATOS CON mongoimport
+
+Ejecutar en una terminal (cmd o PowerShell), NO dentro de mongosh,
+ubicados en la carpeta donde están products.json y orders.json:
+
+  mongoimport --db ecommerce_db --collection products --file products.json --jsonArray --drop
+  mongoimport --db ecommerce_db --collection orders --file orders.json --jsonArray --drop
+
+Esperado:
+  "5 document(s) imported successfully. 0 document(s) failed to import."
+  "4 document(s) imported successfully. 0 document(s) failed to import."
+
+--drop borra la colección antes de importar (junto con sus índices y su
+validador). Así los scripts se pueden volver a correr desde cero
+repitiendo esta carga.
+
+Después verificar la carga:
+  mongosh ecommerce_db 00_verificacion.js
+
+Para correr cada ejercicio (siempre desde esta carpeta):
+  mongosh ecommerce_db 01_ej01_filtro_subdocumentos.js
+  mongosh ecommerce_db 02_ej02_proyeccion.js
+  mongosh ecommerce_db 03_ej03_arrays_explain.js
+  mongosh ecommerce_db 06_ej06_texto_fulltext.js
+  mongosh ecommerce_db 07_ej07_multikey_ttl.js
+  mongosh ecommerce_db 08_ej08_agregacion_ventas.js
+  mongosh ecommerce_db 09_ej09_unwind_ranking.js
+  mongosh ecommerce_db 10_ej10_lookup.js
+  mongosh ecommerce_db 11_ej11_facet.js
+  mongosh ecommerce_db 12_ej12_json_schema.js
+
+Conviene correr cada script con su propio comando "mongosh ecommerce_db
+archivo.js": varios scripts definen variables con el mismo nombre
+(pipeline, titulo...) y si se cargan con load() uno tras otro en la misma
+sesión de mongosh, el segundo da error "has already been declared".
+
+ORDEN: 00_verificacion, 01, 02, 03, 06, 07, 08, 09, 10, 11, 12.
+(El enunciado no tiene ejercicios 4 y 5; ver la nota en 03_ej03.js.)
+El 12 conviene dejarlo para el final porque activa el validador.
