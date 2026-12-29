@@ -1,5 +1,11 @@
 # AndesExpress — implementación ejecutable (DDBMS)
 
+[![MySQL 8.0](https://img.shields.io/badge/MySQL-8.0-blue?logo=mysql)](https://www.mysql.com/)
+[![Python 3](https://img.shields.io/badge/Python-3-blue?logo=python)](https://www.python.org/)
+[![Docker Compose](https://img.shields.io/badge/Docker-Compose-blue?logo=docker)](https://docs.docker.com/compose/)
+[![2PC / XA](https://img.shields.io/badge/Two--Phase--Commit-XA-green)](https://dev.mysql.com/doc/refman/8.0/en/xa.html)
+[![Distributed DB](https://img.shields.io/badge/Bases de Datos-Distribuidas-purple)](https://en.wikipedia.org/wiki/Distributed_database)
+
 Solución real del enunciado de [`Enunciado.md`](Enunciado.md), complementaria a la teoría de [`Solucion.md`](Solucion.md).
 Usa **4 instancias MySQL independientes** y **MySQL XA** para Two-Phase Commit real, no simulado con flags.
 
